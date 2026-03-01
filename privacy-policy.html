@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Union Time Tracker</title>
+<style>
+  :root { --bg: #0d0d14; --surface: #1a1a2e; --text: #e0e0e0; --dim: #9a9aaa; --accent: #f5a623; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 24px; max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; color: var(--accent); margin-bottom: 6px; }
+  h2 { font-size: 1.15rem; color: var(--accent); margin: 28px 0 10px; border-bottom: 1px solid #2a2a3e; padding-bottom: 6px; }
+  p, li { font-size: 0.92rem; color: var(--dim); margin-bottom: 10px; }
+  ul { padding-left: 22px; margin-bottom: 12px; }
+  .effective { font-size: 0.82rem; color: var(--dim); margin-bottom: 24px; }
+  a { color: var(--accent); }
+  .badge { display: inline-block; background: rgba(245,166,35,.15); color: var(--accent); padding: 3px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: 600; margin-bottom: 18px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; }
+  th, td { text-align: left; padding: 10px 12px; border: 1px solid #2a2a3e; font-size: 0.85rem; }
+  th { background: var(--surface); color: var(--accent); font-weight: 600; }
+  td { color: var(--dim); }
+  .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #2a2a3e; font-size: 0.8rem; color: var(--dim); }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p style="font-size:1rem;color:var(--text);margin-bottom:4px;"><strong>Union Time Tracker</strong></p>
+<p class="effective">Effective Date: March 1, 2026 &nbsp;·&nbsp; Last Updated: March 1, 2026</p>
+<span class="badge">Your data never leaves your device</span>
+
+<p>Union Time Tracker ("the App") is published by Overclocked Apps TX ("we", "us"). This policy describes how the App handles your information.</p>
+
+<h2>1. Data Storage — 100% Local</h2>
+<p>All data you enter into the App — including time entries, projects, clients, pay rates, mileage logs, and pay stub records — is stored <strong>exclusively on your device</strong> using the browser's localStorage API within the Android WebView. We do not operate servers, databases, or cloud infrastructure that receive or store your data.</p>
+
+<table>
+  <tr><th>Data Category</th><th>Stored Where</th><th>Sent Anywhere?</th></tr>
+  <tr><td>Time entries, hours, pay calculations</td><td>Device only (localStorage)</td><td>No</td></tr>
+  <tr><td>Projects, clients, rates, OT rules</td><td>Device only (localStorage)</td><td>No</td></tr>
+  <tr><td>Mileage logs</td><td>Device only (localStorage)</td><td>No</td></tr>
+  <tr><td>Pay stub reconciliation data</td><td>Device only (localStorage)</td><td>No</td></tr>
+  <tr><td>CBA profile exports</td><td>Device only (Downloads folder)</td><td>Only if you manually share</td></tr>
+  <tr><td>Backup JSON files</td><td>Device only (Downloads folder)</td><td>Only if you manually share</td></tr>
+  <tr><td>CSV report exports</td><td>Device only (Downloads folder)</td><td>Only if you manually share</td></tr>
+</table>
+
+<h2>2. What We Do NOT Collect</h2>
+<ul>
+  <li>We do <strong>not</strong> collect personal information (name, email, phone number, SSN, union card number)</li>
+  <li>We do <strong>not</strong> collect location or GPS data</li>
+  <li>We do <strong>not</strong> use analytics, tracking pixels, or telemetry</li>
+  <li>We do <strong>not</strong> use advertising SDKs or display ads</li>
+  <li>We do <strong>not</strong> share, sell, or transmit any data to third parties</li>
+  <li>We do <strong>not</strong> use Firebase, Google Analytics, Facebook SDK, or any analytics platform</li>
+  <li>We do <strong>not</strong> create user accounts or require login</li>
+</ul>
+
+<h2>3. Network Usage</h2>
+<p>The App requests the INTERNET permission solely to load Google Fonts (fonts.googleapis.com) and no other external resources. If the device is offline, the App functions fully using system fonts as a fallback. No user data is transmitted over the network at any time.</p>
+
+<h2>4. Permissions Explained</h2>
+<table>
+  <tr><th>Permission</th><th>Why It's Needed</th></tr>
+  <tr><td>INTERNET</td><td>Load Google Fonts CDN for typography (no user data sent)</td></tr>
+  <tr><td>POST_NOTIFICATIONS</td><td>Clock-out reminder notifications (opt-in, configurable in Settings)</td></tr>
+  <tr><td>VIBRATE</td><td>Haptic feedback on button interactions</td></tr>
+  <tr><td>WAKE_LOCK</td><td>Keep the clock timer running accurately when the screen is off</td></tr>
+  <tr><td>FOREGROUND_SERVICE</td><td>Show persistent "Clocked In" notification so Android doesn't kill the timer</td></tr>
+</table>
+
+<h2>5. Data Sharing — User-Initiated Only</h2>
+<p>The App includes export features (CSV reports, JSON backups, CBA profiles) that save files to your device's Downloads folder. If you choose to share these files via Android's share sheet (text message, email, etc.), that sharing is initiated by you and handled by your chosen third-party app. We have no involvement in or visibility into that process.</p>
+
+<h2>6. Data Retention &amp; Deletion</h2>
+<p>Since all data is stored locally on your device:</p>
+<ul>
+  <li><strong>To delete all data:</strong> Clear the App's data (Settings → Apps → Union Time → Storage → Clear Data) or uninstall the App</li>
+  <li><strong>To delete individual entries:</strong> Use the delete function or swipe-to-delete within the App</li>
+  <li><strong>Uninstalling removes everything</strong> — we retain nothing because we never had it</li>
+</ul>
+
+<h2>7. Children's Privacy</h2>
+<p>The App is not directed at children under 13 and does not knowingly collect information from children. The App is a professional tool designed for working adults.</p>
+
+<h2>8. Security</h2>
+<p>Your data is protected by your device's own security measures (screen lock, encryption). Since data never leaves your device, there is no risk of server-side breaches. We recommend enabling device encryption and using a strong screen lock.</p>
+
+<h2>9. Changes to This Policy</h2>
+<p>If we update this policy, we will post the revised version at this URL and update the "Last Updated" date. Material changes will be noted in the App's update release notes on Google Play.</p>
+
+<h2>10. Contact</h2>
+<p>For questions or concerns about this privacy policy:</p>
+<p>
+  <strong>Overclocked Apps TX</strong><br>
+  Email: <a href="mailto:overclocked.apps.tx@gmail.com">overclocked.apps.tx@gmail.com</a><br>
+  Google Play Developer: Overclocked Apps TX
+</p>
+
+<div class="footer">
+  <p>© 2026 Overclocked Apps TX. Union Time Tracker is not affiliated with any specific labor union or trade organization.</p>
+</div>
+
+</body>
+</html>
